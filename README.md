@@ -64,7 +64,7 @@ Je conçois des solutions data permettant :
 
 ## 📫 Contact
 
-📧 Email : madoussoukeita70@email.com  
+📧 Email : madoussoukeita70@gmail.com  
 🔗 LinkedIn :https://www.linkedin.com/in/madoussou-keita-821a76235/
 
 🌐 Portfolio : A venir  
