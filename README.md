@@ -1,4 +1,3 @@
-# KEITA-Madoussou
 # 👋 Bonjour, je suis Madoussou
 
 🎯 Data Analyst spécialisé en automatisation des processus et analyse avancée de données.
